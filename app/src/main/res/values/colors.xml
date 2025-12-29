@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="_383737">#383737</color>
+    <color name="colorAccent">#FF4081</color>
+    <color name="operatorColor">#06D314</color>
+    <color name="equalColor">#FF0000</color>
+    <color name="clearColor">#FF0000</color>
+    <color name="displayBg">#1E1E1E</color>
+    <color name="displayText">#FFFFFF</color>
+    <color name="numberColor">#424242</color>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+</resources>
